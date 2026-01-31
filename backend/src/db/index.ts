@@ -21,7 +21,7 @@ export const pool = new Pool({
   ssl: {
     rejectUnauthorized: false, // Required for Neon
   },
-});
+})
 
 export const checkConnection = async () => {
   try {

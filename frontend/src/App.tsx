@@ -10,27 +10,27 @@ function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route 
-          path="/sign-in/*" 
+          path="/login/*" 
           element={<SignInPage />} 
         />
         <Route 
-          path="/sign-up/*" 
+          path="/signup/*" 
           element={<SignUpPage />} 
         />
         {/* Example protected route - or protect Home if required */}
-        {/* <Route
+        <Route
           path="/dashboard"
           element={
             <>
               <SignedIn>
-                <Dashboard />
+                {/* <Dashboard /> */}
               </SignedIn>
               <SignedOut>
                 <RedirectToSignIn />
               </SignedOut>
             </>
           }
-        /> */}
+        />
       </Routes>
     </Router>
   );

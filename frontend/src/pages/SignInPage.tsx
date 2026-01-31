@@ -3,7 +3,7 @@ import { SignIn } from "@clerk/clerk-react"
 export default function SignInPage() {
   return (
     <div className="flex justify-center items-center min-h-screen bg-transparent">
-      <SignIn path="/sign-in" routing="path" signUpUrl="/sign-up" />
+      <SignIn path="/login" routing="path" signUpUrl="/login" />
     </div>
   )
 }
