@@ -1,0 +1,69 @@
+# ===============================
+# OS / System
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Logs
+# ===============================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===============================
+# Environment variables
+# ===============================
+.env
+.env.*
+!.env.example
+
+# ===============================
+# Node / React dependencies
+# ===============================
+node_modules/
+
+# ===============================
+# Build outputs (React / Vite / Next)
+# ===============================
+dist/
+build/
+out/
+
+# ===============================
+# React / Vite cache
+# ===============================
+.vite/
+.eslintcache
+
+# ===============================
+# Backend runtime files
+# ===============================
+coverage/
+.tmp/
+.cache/
+
+# ===============================
+# IDE / Editor
+# ===============================
+.vscode/
+.idea/
+*.iml
+
+# ===============================
+# TypeScript
+# ===============================
+*.tsbuildinfo
+
+# ===============================
+# Subproject handling
+# (applies to any nested frontend/backend folders)
+# ===============================
+**/node_modules/
+**/dist/
+**/build/
+**/.env
+**/.env.*
